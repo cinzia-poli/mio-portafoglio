@@ -1,23 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="it">
     <head>
-        <meta charset="utf-8">
-        <title>modificare</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Modifica</title>
         <link rel="stylesheet" href="estetica.css">
     </head>
     <body>
-        <h1>modificare il Catalogo</h1>
-        <p>Qui c'è l'elenco di tutti i tuoi film, con accanto la valutazione, la data di visione
-            e, se ci sono, le note personali. Selezionare il contenuto che si vuole modificare.
-        </p>
-        <table border="1px">
-            <tr><td><b>Titolo</b></td><td><b>Autore</b></td><td><b>Data</b></td><td><b>Valutazione</b></td><td><b>Note</b></td></tr>
-            <tr><td>Interstellar</td><td>Christopher Nolan</td><td>10/04/21</td><td>9.5/10</td><td>film ben fatto</td></tr>
-            <tr><td>Creep</td><td>Patrick Brace</td><td>23/07/24</td><td>9.9/10</td><td>fantastico</td></tr>
-            <tr><td>Saw</td><td>Peter Spierig</td><td>15/03/23</td><td>9.0/10</td><td>figo</td></tr>
-        </table>
 
-        <p>Per tornare alla pagina iniziale: <a href="index.html">Home</a></p>
-        <p>Per tornare alla pagina precedente: <a href="sezioneFilm.html">Film</a></p>
+        <header class="intestazione">
+            <h1>Modificare il catalogo</h1>
+            <p>Il catalogo dei tuoi film</p>
+        </header>
+
+        <nav class="menu">
+            <a href="sezioneAggiungereFilm.html">Aggiungere</a>
+            <a href="sezioneModificaFilm.html">Modificare</a>
+            <a href="sezioneVisualizzaFilm.html">Visualizzare</a>
+            <a href="index.html">Home</a>
+        </nav>
+
+        <main>
+            <p>Qui c’è l’elenco di tutti i tuoi film, con accanto la valutazione, la data di visione e, se ci sono, le note personali. Seleziona il contenuto che vuoi modificare.</p>
+
+            <div class="scheda">
+                <div class="riga riga-titoli">
+                    <div class="cella">Titolo</div>
+                    <div class="cella">Autore</div>
+                    <div class="cella">Data</div>
+                    <div class="cella">Valutazione</div>
+                    <div class="cella">Note</div>
+                </div>
+                <div class="riga">
+                    <div class="cella" data-label="Titolo">Interstellar</div>
+                    <div class="cella" data-label="Autore">Christopher Nolan</div>
+                    <div class="cella" data-label="Data">10/04/21</div>
+                    <div class="cella" data-label="Valutazione">9.5/10</div>
+                    <div class="cella" data-label="Note">film ben fatto</div>
+                </div>
+                <div class="riga">
+                    <div class="cella" data-label="Titolo">Creep</div>
+                    <div class="cella" data-label="Autore">Patrick Brace</div>
+                    <div class="cella" data-label="Data">23/07/24</div>
+                    <div class="cella" data-label="Valutazione">9.9/10</div>
+                    <div class="cella" data-label="Note">fantastico</div>
+                </div>
+                <div class="riga">
+                    <div class="cella" data-label="Titolo">Saw</div>
+                    <div class="cella" data-label="Autore">Peter Spierig</div>
+                    <div class="cella" data-label="Data">15/03/23</div>
+                    <div class="cella" data-label="Valutazione">9.0/10</div>
+                    <div class="cella" data-label="Note">figo</div>
+                </div>
+            </div>
+
+        </main>
+
     </body>
 </html>
