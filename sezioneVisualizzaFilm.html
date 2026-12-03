@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% from "_tabella.html" import tabella %}
+
+{% block titolo %}Visualizza{% endblock %}
+{% block h1 %}Catalogo{% endblock %}
+{% block sottotitolo %}Il catalogo dei tuoi film{% endblock %}
+
+{% block contenuto %}
+<p>Qui c’è l’elenco di tutti i tuoi film, con accanto la valutazione, la data di visione e, se ci sono, le note personali.</p>
+
+{{ tabella(elementi) }}
+{% endblock %}

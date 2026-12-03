@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{% block titolo %}{% endblock %}</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='estetica.css') }}">
+    </head>
+    <body>
+
+        <header class="intestazione">
+            <h1>{% block h1 %}{% endblock %}</h1>
+            <p>{% block sottotitolo %}{% endblock %}</p>
+        </header>
+
+        <nav class="menu">
+            {% for testo, pagina in menu %}
+            <a href="{{ url_for(pagina) }}">{{ testo }}</a>
+            {% endfor %}
+        </nav>
+
+        <main>
+            {% block contenuto %}{% endblock %}
+        </main>
+
+        <footer class="piede">
+            <p>Il tuo catalogo di film e serie TV</p>
+        </footer>
+
+    </body>
+</html>
