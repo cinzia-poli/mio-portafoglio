@@ -10,7 +10,7 @@
     Inserisci nei rispettivi campi le informazioni sul film.</p>
 
 <form method="post" action="{{ url_for('aggiungere_film') }}">
-    {{ tabella(elementi, con_input=True, suffisso="Film") }}
+    {{ tabella(elementi, con_input=True) }}
 
     <div class="azioni">
         <button class="bottone" type="submit">Salva modifiche</button>
