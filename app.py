@@ -24,10 +24,6 @@ MENU_SERIE = [("Aggiungere", "aggiungere_serie"), ("Modificare", "modifica_serie
               ("Visualizzare", "visualizza_serie"), ("Home", "home")]
 
 
-def nuovo_elemento(suffisso):
-    campi = ["titolo", "autore", "data", "valutazione", "note"]
-    return {c: request.form.get(c + suffisso, "").strip() for c in campi}
-
 # home
 @app.route("/")
 def home():
@@ -39,13 +35,8 @@ def home():
 def film():
     return render_template("sezioneFilm.html", menu=MENU_FILM)
 
-@app.route("/film/aggiungere", methods=["GET", "POST"])
+@app.route("/film/aggiungere")
 def aggiungere_film():
-    if request.method == "POST":
-        elemento = nuovo_elemento("Film")
-        if elemento["titolo"]:
-            FILM.append(elemento)
-        return redirect(url_for("aggiungere_film"))
     return render_template("sezioneAggiungereFilm.html", elementi=FILM, menu=MENU_FILM)
 
 @app.route("/film/modifica")
@@ -62,13 +53,8 @@ def visualizza_film():
 def serie():
     return render_template("sezioneSerie.html", menu=MENU_SERIE)
 
-@app.route("/serie/aggiungere", methods=["GET", "POST"])
+@app.route("/serie/aggiungere")
 def aggiungere_serie():
-    if request.method == "POST":
-        elemento = nuovo_elemento("Serie")
-        if elemento["titolo"]:
-            SERIE.append(elemento)
-        return redirect(url_for("aggiungere_serie"))
     return render_template("sezioneAggiungereSerie.html", elementi=SERIE, menu=MENU_SERIE)
 
 @app.route("/serie/modifica")
