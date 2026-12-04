@@ -23,6 +23,11 @@ MENU_FILM = [("Aggiungere", "aggiungere_film"), ("Modificare", "modifica_film"),
 MENU_SERIE = [("Aggiungere", "aggiungere_serie"), ("Modificare", "modifica_serie"),
               ("Visualizzare", "visualizza_serie"), ("Home", "home")]
 
+"""
+def suffisso():
+    return (suffisso)
+"""
+
 
 # home
 @app.route("/")
