@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "_tabella.html" import tabella %}
+
+{% block titolo %}Modifica{% endblock %}
+{% block h1 %}Modificare il catalogo{% endblock %}
+{% block sottotitolo %}Il catalogo delle tue serie TV{% endblock %}
+
+{% block contenuto %}
+<p>Qui c’è l’elenco di tutte le tue serie TV, con accanto la valutazione, la data di visione e, se ci sono, le note personali. 
+    Seleziona il contenuto che vuoi modificare.</p>
+
+{{ tabella(elementi) }}
+{% endblock %}

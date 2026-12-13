@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_tabella.html" import tabella %}
+
+{% block titolo %}Aggiungere{% endblock %}
+{% block h1 %}Aggiungere al catalogo{% endblock %}
+{% block sottotitolo %}Il catalogo dei tuoi film{% endblock %}
+
+{% block contenuto %}
+<p>Qui c’è l’elenco di tutti i tuoi film, con accanto la valutazione, la data di visione e, se ci sono, le note personali. 
+    Inserisci nei rispettivi campi le informazioni sul film.</p>
+
+<form method="post" action="{{ url_for('aggiungere_film') }}">
+    {{ tabella(elementi, con_input=True, suffisso="Film") }}
+
+    <div class="azioni">
+        <button class="bottone" type="submit">Salva modifiche</button>
+    </div>
+</form>
+{% endblock %}
