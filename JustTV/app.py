@@ -23,6 +23,21 @@ MENU_FILM = [("Aggiungere", "aggiungere_film"), ("Modificare", "modifica_film"),
 MENU_SERIE = [("Aggiungere", "aggiungere_serie"), ("Modificare", "modifica_serie"),
               ("Visualizzare", "visualizza_serie"), ("Home", "home")]
 
+"""
+@app.route("/film/aggiungere", methods=["GET", "POST"])
+def aggiungere_film():
+    if request.method == "POST":
+        titolo = request.form("titolo")
+        return render_template("_tabella.html", titolo=titolo)
+    return render_template("sezioneAggiugereFilm.html")
+
+@app.route("/serie/aggiungere", methods=["GET", "POST"])
+def aggiungere_serie():
+    if request.method == "POST":
+        titolo = request.form("titolo")
+        return render_template("_tabella.html", titolo=titolo)
+    return render_template("sezioneAggiugereSerie.html")
+"""
 
 def nuovo_elemento(suffisso):
     campi = ["titolo", "autore", "data", "valutazione", "note"]
