@@ -1,4 +1,4 @@
-{% macro tabella(elementi, con_input=False, suffisso="") %}
+{% macro tabella(elementi, con_input=False) %}
 <div class="scheda">
     <div class="riga riga-titoli">
         <div class="cella">Titolo</div>
@@ -19,7 +19,7 @@
     {% if con_input %}
     <div class="riga riga-nuovo">
         {% for campo in ["titolo", "autore", "data", "valutazione", "note"] %}
-        <div class="cella" data-label="{{ campo|capitalize }}"><input name="{{ campo }}{{ suffisso }}" type="text" value="" size="40" maxlength="200" /></div>
+        <div class="cella"><input name="{{ campo }}" type="text" value="" size="40" maxlength="200" /></div>
         {% endfor %}
     </div>
     {% endif %}
