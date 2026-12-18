@@ -29,3 +29,31 @@
 
     </body>
 </html>
+
+<!-- 
+    <div class="scheda">
+        <div class="riga riga-titoli">
+            <div class="cella">Titolo</div>
+            <div class="cella">Autore</div>
+            <div class="cella">Data</div> 
+            <div class="cella">Valutazione</div>
+            <div class="cella">Note</div>
+        </div>
+        {% for x in elementi %}
+        <div class="riga">
+            <div class="cella" data-label="Titolo">{{ x.titolo }}</div>
+            <div class="cella" data-label="Autore">{{ x.autore }}</div>
+            <div class="cella" data-label="Data">{{ x.data }}</div>
+            <div class="cella" data-label="Valutazione">{{ x.valutazione }}</div>
+            <div class="cella" data-label="Note">{{ x.note }}</div>
+        </div>
+        {% endfor %}
+        {% if con_input %}
+        <div class="riga riga-nuovo">
+            {% for campo in ["titolo", "autore", "data", "valutazione", "note"] %}
+            <div class="cella"><input name="{{ campo }}" type="text" value="" size="40" maxlength="200" /></div>
+            {% endfor %}
+        </div>
+        {% endif %}
+    </div>
+-->
